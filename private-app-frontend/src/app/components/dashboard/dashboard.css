@@ -1,0 +1,57 @@
+.dashboard-container {
+  padding: 20px;
+  background-color: #121212;
+  min-height: 100vh;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+  border-bottom: 1px solid #333;
+  padding-bottom: 20px;
+}
+
+h1 {
+  color: #fff;
+}
+
+.btn-logout {
+  background-color: #ff5252;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+  border: 1px solid #333;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background-color: #252525;
+  border-color: #4FC3F7;
+}
+
+.card h2 {
+  color: #4FC3F7;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #aaa;
+}

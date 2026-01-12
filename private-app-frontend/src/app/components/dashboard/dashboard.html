@@ -1,0 +1,20 @@
+<div class="dashboard-container">
+  <header class="dashboard-header">
+    <h1>Panel de Control</h1>
+    <button (click)="logout()" class="btn-logout">Cerrar Sesión</button>
+  </header>
+  <div class="dashboard-grid">
+    <div class="card" routerLink="/quotes">
+      <h2>Cotizaciones</h2>
+      <p>Gestionar cotizaciones y presupuestos.</p>
+    </div>
+    <div class="card" routerLink="/clients">
+      <h2>Clientes</h2>
+      <p>Administrar base de datos de clientes.</p>
+    </div>
+    <div class="card" routerLink="/projects">
+      <h2>Proyectos</h2>
+      <p>Seguimiento de proyectos en curso.</p>
+    </div>
+  </div>
+</div>

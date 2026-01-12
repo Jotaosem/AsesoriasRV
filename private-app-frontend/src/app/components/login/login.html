@@ -1,0 +1,19 @@
+<div class="login-container">
+  <div class="login-card">
+    <h2>Bienvenido a RV</h2>
+    <form (submit)="onSubmit($event)">
+      <div class="form-group">
+        <label for="username">Usuario</label>
+        <input type="text" id="username" [value]="username()" (input)="updateUsername($event)" required>
+      </div>
+      <div class="form-group">
+        <label for="password">Contraseña</label>
+        <input type="password" id="password" [value]="password()" (input)="updatePassword($event)" required>
+      </div>
+      <button type="submit" class="btn">Ingresar</button>
+      @if (error()) {
+        <p class="error">{{ error() }}</p>
+      }
+    </form>
+  </div>
+</div>
